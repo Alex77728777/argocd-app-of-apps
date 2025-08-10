@@ -1,0 +1,9 @@
+qa:
+  appname: "qa-app"
+  repourl: "https://github.com/Alex77728777/argotest.git"
+  apppath: "firstapp"
+
+dev:
+  appname: "dev-app"
+  repourl: "https://github.com/Alex77728777/argotest.git"
+  apppath: "test-argo"
